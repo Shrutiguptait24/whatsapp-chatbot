@@ -9,7 +9,7 @@ import org.springframework.web.bind.annotation.RestController;
 @RestController
 public class WebHookController {
 
-    private ChatService chatService;
+    private final ChatService chatService;
 
     public WebHookController(ChatService chatService){
         this.chatService = chatService;
